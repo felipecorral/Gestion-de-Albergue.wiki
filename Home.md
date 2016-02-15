@@ -16,3 +16,10 @@ Gestionar Reservas de camas
 
 #Clases
 
+   Huesped
+   Reserva
+   Cama
+   Empleado
+   Ubicacion
+   Habitacion
+
